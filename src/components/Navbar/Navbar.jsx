@@ -5,7 +5,7 @@ const Navbar = () => {
     <div className=" Navbar bg-base-100 shadow-sm py-3">
       <div className="flex justify-between items-center w-11/12 mx-auto">
         <div className="flex-1">
-          <a className="text-2xl font-bold">CS — Ticket System</a>
+          <a className="text-xl md:text-2xl font-bold">CS — Ticket System</a>
         </div>
         <div className="flex flex-col md:flex-row justify-around items-center gap-4 font-semibold">
           <div className="hidden md:block">
