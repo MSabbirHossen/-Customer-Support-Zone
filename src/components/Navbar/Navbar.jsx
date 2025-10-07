@@ -2,7 +2,7 @@ import React from "react";
 
 const Navbar = () => {
   return (
-    <div className=" Navbar bg-base-100 shadow-sm py-3">
+    <nav className=" Navbar bg-base-100 shadow-sm py-3">
       <div className="flex justify-between items-center w-11/12 mx-auto">
         <div className="flex-1">
           <a className="text-xl md:text-2xl font-bold">CS — Ticket System</a>
@@ -21,7 +21,7 @@ const Navbar = () => {
           <button className="btn bg-[#6d37e5] text-white">+ New Ticket</button>
         </div>
       </div>
-    </div>
+    </nav>
   );
 };
 
