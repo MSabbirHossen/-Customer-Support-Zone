@@ -1,9 +1,10 @@
 import "./App.css";
+import Navbar from "./components/Navbar/Navbar";
 
 function App() {
   return (
     <>
-      <h1 className="text-center text-4xl">Basic Setup completed.</h1>
+      <Navbar></Navbar>
     </>
   );
 }
