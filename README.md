@@ -10,6 +10,8 @@ This project is a React-based **Customer Support Zone** designed to display cust
 
 ---
 
+Progress
+
 ## 📌 Features & Requirements
 
 ### ✅ Navbar
@@ -23,7 +25,7 @@ This project is a React-based **Customer Support Zone** designed to display cust
 - Shows a **linear gradient** background.
 - Displays ticket statistics:
 
-  - **In Progress Count**
+  - **In Count**
   - **Resolved Count** (default = 0).
 
 ### ✅ Main Section
