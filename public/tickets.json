@@ -14,7 +14,7 @@
     "description": "No email notifications are being sent for new user registrations.",
     "customer": "Michael Brown",
     "priority": "Medium",
-    "status": "In-Progress",
+    "status": "Open",
     "createdAt": "2025-10-05"
   },
   {
@@ -32,7 +32,7 @@
     "description": "Password reset link returns a 404 error.",
     "customer": "James Anderson",
     "priority": "High",
-    "status": "Resolved",
+    "status": "Open",
     "createdAt": "2025-10-03"
   },
   {
@@ -49,8 +49,8 @@
     "title": "Payment gateway timeout",
     "description": "Users report payment failure during checkout.",
     "customer": "Sarah Johnson",
-    "priority": "Critical",
-    "status": "In-Progress",
+    "priority": "Low",
+    "status": "Open",
     "createdAt": "2025-10-01"
   },
   {
@@ -59,7 +59,7 @@
     "description": "Some product images are missing or not displaying properly.",
     "customer": "Emily Davis",
     "priority": "Low",
-    "status": "Resolved",
+    "status": "Open",
     "createdAt": "2025-09-30"
   },
   {
@@ -77,7 +77,7 @@
     "description": "Uploading avatars shows success but doesn’t update in profile.",
     "customer": "Sophia Taylor",
     "priority": "Medium",
-    "status": "In-Progress",
+    "status": "Open",
     "createdAt": "2025-09-28"
   },
   {
@@ -86,7 +86,7 @@
     "description": "Clicking 'Export CSV' has no action.",
     "customer": "EduSmart",
     "priority": "Medium",
-    "status": "Resolved",
+    "status": "Open",
     "createdAt": "2025-09-27"
   },
   {
@@ -103,7 +103,7 @@
     "title": "API rate limit error",
     "description": "Frequent 429 responses from the analytics API.",
     "customer": "Olivia Martinez",
-    "priority": "Critical",
+    "priority": "Low",
     "status": "Open",
     "createdAt": "2025-09-25"
   }

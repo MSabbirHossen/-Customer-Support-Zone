@@ -1,20 +1,16 @@
-import React, { use } from "react";
+import React from "react";
 
-const Banner = ({ ticketPromise }) => {
-  const tickets = use(ticketPromise);
-  // const [resolvedCount, setresolvedCount] = useState(0);
-
+const Banner = ({ ticketStatus }) => {
   // Count In-Progress tickets
-  const inProgressCount = tickets.filter(
+  const inProgressCount = ticketStatus.filter(
     (ticket) => ticket.status === "In-Progress"
   ).length;
 
   // Count Resolved tickets
 
-  const resolvedCount = tickets.filter(
+  const resolvedCount = ticketStatus.filter(
     (ticket) => ticket.status === "Resolved"
   ).length;
-  // setresolvedCount(Checkresolved);
 
   return (
     <div className="w-11/12 p-2 mx-auto flex flex-col md:flex-row items-center gap-4 md:gap-10  text-white text-xl font-bold my-5">

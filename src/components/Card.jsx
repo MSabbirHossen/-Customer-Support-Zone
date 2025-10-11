@@ -1,16 +1,21 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCalendar } from "@fortawesome/free-regular-svg-icons";
-import React from "react";
 import { toast } from "react-toastify";
 
-const Card = ({ post }) => {
+const Card = ({ ticket, ticketStatus, setTicketStatus }) => {
   const { id, title, description, customer, priority, status, createdAt } =
-    post;
+    ticket;
   // console.log(id, title, description, customer, priority, status, createdAt);
 
   const handleAddToTaskStatus = () => {
     toast(`Issue #2510${id} is added to Task Status.`);
-    console.log("The card clicked");
+    // console.log("The card clicked");
+
+    if (ticket.status === "Open") {
+      ticket.status = "In-Progress";
+    }
+    const newStatus = [...ticketStatus, ticket.status];
+    setTicketStatus(newStatus);
   };
   return (
     <div
@@ -19,8 +24,24 @@ const Card = ({ post }) => {
     >
       <div className="flex justify-between items-center">
         <h1 className="text-lg font-semibold">{title}</h1>
-        <div className="btn bg-green-300 rounded-3xl px-3 py-1 flex items-center gap-1">
-          <div className="p-2 bg-green-700 rounded-full"></div>
+        <div
+          className={`rounded-3xl px-3 py-1 flex items-center gap-1 ${
+            status == "Open"
+              ? "bg-red-400 "
+              : status == "In-Progress"
+              ? " bg-yellow-300"
+              : " bg-green-300 "
+          }`}
+        >
+          <div
+            className={`p-2 rounded-full font-semibold shadow mr-2 ${
+              status == "Open"
+                ? "bg-red-700 "
+                : status == "In-Progress"
+                ? " bg-yellow-700"
+                : " bg-green-700 "
+            }`}
+          ></div>
           {status}
         </div>
       </div>
@@ -30,7 +51,17 @@ const Card = ({ post }) => {
           <p id="id" className="text-gray-400">
             #2510{id}
           </p>
-          <p className="">{priority}</p>
+          <p
+            className={`font-semibold py-1 px-2 rounded ${
+              priority == "High"
+                ? "text-red-500"
+                : priority == "Medium"
+                ? "text-yellow-500"
+                : "text-green-500"
+            }`}
+          >
+            {priority}
+          </p>
         </div>
         <div className="flex justify-between items-center gap-6">
           <p className="text-gray-400">{customer}</p>
