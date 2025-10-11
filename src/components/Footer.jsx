@@ -1,4 +1,10 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import {
+  faLinkedinIn,
+  faFacebook,
+  faTwitter,
+} from "@fortawesome/free-brands-svg-icons";
+import { faEnvelope } from "@fortawesome/free-regular-svg-icons";
 
 const Footer = () => {
   return (
@@ -40,19 +46,19 @@ const Footer = () => {
           <h4 className="text-white font-semibold mb-2">Social Links</h4>
           <ul className="space-y-1 text-sm">
             <li>
-              <FontAwesomeIcon icon="fa-brands fa-x-twitter" />
+              <FontAwesomeIcon icon={faTwitter} />
               @CS — Ticket System
             </li>
             <li>
-              <FontAwesomeIcon icon="fa-brands fa-linkedin-in" />
+              <FontAwesomeIcon icon={faLinkedinIn} />
               @CS — Ticket System
             </li>
             <li>
-              <FontAwesomeIcon icon="fa-brands fa-facebook" />
+              <FontAwesomeIcon icon={faFacebook} />
               @CS — Ticket System
             </li>
             <li>
-              <FontAwesomeIcon icon="fa-regular fa-envelope" />
+              <FontAwesomeIcon icon={faEnvelope} />
               support@cst.com
             </li>
           </ul>

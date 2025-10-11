@@ -14,7 +14,7 @@
     "description": "No email notifications are being sent for new user registrations.",
     "customer": "Michael Brown",
     "priority": "Medium",
-    "status": " In-Progress",
+    "status": "In-Progress",
     "createdAt": "2025-10-05"
   },
   {
@@ -50,7 +50,7 @@
     "description": "Users report payment failure during checkout.",
     "customer": "Sarah Johnson",
     "priority": "Critical",
-    "status": " In-Progress",
+    "status": "In-Progress",
     "createdAt": "2025-10-01"
   },
   {
@@ -77,7 +77,7 @@
     "description": "Uploading avatars shows success but doesn’t update in profile.",
     "customer": "Sophia Taylor",
     "priority": "Medium",
-    "status": " In-Progress",
+    "status": "In-Progress",
     "createdAt": "2025-09-28"
   },
   {
