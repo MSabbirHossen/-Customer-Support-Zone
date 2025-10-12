@@ -1,12 +1,9 @@
 import React from "react";
 
 const Banner = ({ ticketStatus }) => {
-  // Count In-Progress tickets
   const inProgressCount = ticketStatus.filter(
     (ticket) => ticket.status === "In-Progress"
   ).length;
-
-  // Count Resolved tickets
 
   const resolvedCount = ticketStatus.filter(
     (ticket) => ticket.status === "Resolved"

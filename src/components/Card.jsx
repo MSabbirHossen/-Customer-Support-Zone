@@ -5,11 +5,9 @@ import { toast } from "react-toastify";
 const Card = ({ ticket, ticketStatus, setTicketStatus }) => {
   const { id, title, description, customer, priority, status, createdAt } =
     ticket;
-  // console.log(id, title, description, customer, priority, status, createdAt);
 
   const handleAddToTaskStatus = () => {
-    toast(`Issue #2510${id} is added to Task Status.`);
-    // console.log("The card clicked");
+    toast(`Ticket #2510${id} is added to Task Status.`);
 
     if (ticket.status === "Open") {
       ticket.status = "In-Progress";
@@ -53,9 +51,9 @@ const Card = ({ ticket, ticketStatus, setTicketStatus }) => {
           </p>
           <p
             className={`font-semibold py-1 px-2 rounded ${
-              priority == "High"
+              priority == "HIGH"
                 ? "text-red-500"
-                : priority == "Medium"
+                : priority == "MEDIUM"
                 ? "text-yellow-500"
                 : "text-green-500"
             }`}

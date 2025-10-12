@@ -15,9 +15,7 @@ const ticketPromise = ticketData();
 
 function App() {
   const tickets = use(ticketPromise);
-  // console.log(tickets);
-  // const { ticket } = tickets;
-  // console.log(ticket);
+
   const [ticketStatus, setTicketStatus] = useState(tickets);
   return (
     <div className="bg-[#f5f5f5]">

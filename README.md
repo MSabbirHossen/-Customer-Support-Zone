@@ -1,94 +1,57 @@
-# Private Repository: https://github.com/programming-hero-web-course-4/b12a7-customer-support-zone-MSabbirHossen.git
-
-# live link: https://online-customer-support-zone.netlify.app/
-
-# Keyword: Code for counting ass7 on 50 marks: AsS7&Marks_50\*12/10D
-
 ## Customer Support Zone
 
 This project is a React-based **Customer Support Zone** designed to display customer tickets, track progress, and mark them as resolved. It follows a Figma design and includes additional features like status management, responsiveness, and toast notifications using **React-Toastify**.
 
 ---
 
-Progress
-
-## 📌 Features & Requirements
-
-### ✅ Navbar
-
-- Website name/logo on the **left**.
-- Menu items and **New Ticket** button on the **right**.
-
-### ✅ Banner
-
-- Banner section designed according to Figma.
-- Shows a **linear gradient** background.
-- Displays ticket statistics:
-
-  - **In Count**
-  - **Resolved Count** (default = 0).
-
-### ✅ Main Section
-
-1. **JSON Data **
-
-   - Created **10–15 tickets** with the following properties:
-
-     - `id`, `title`, `description`, `customer`, `priority`, `status`, `createdAt`.
-
-2. **Ticket Cards**
-
-   - Display all ticket information in a **card layout**.
-   - Cards arranged in a **2-column grid** (left side).
-
-3. **Task Status Section**
-
-   - Clicking a card adds it to the **Task Status Section** (right side) and shows alert. It will increase the count of in-progress in banner
-   - Task Status shows:
-
-     - Ticket Title
-     - **Complete Button**
-
-   - Clicking **Complete Button**:
-
-     - show alert
-
-### ✅ Footer
-
-- Designed according to Figma.
-
-### ✅ Responsiveness
-
-- The entire website is **responsive** for mobile devices.
-
-### ✅ Readme:
-
-Create a README file to answer the following question-
-
-- What is JSX, and why is it used?
-- What is the difference between State and Props?
-- What is the useState hook, and how does it work?
-- How can you share state between components in React?
-- How is event handling done in React?
+---
 
 ---
 
-###
+### **1. What is JSX, and why is it used?**
 
-## 📌 Challenge Requirements
+**JSX (JavaScript XML)** is a syntax extension that lets you write HTML-like code inside JavaScript.
+It makes React components easier to write and understand by combining markup and logic in one place.
 
-### 🔔 React-Toastify
+### **2. What is the difference between State and Props?**
 
-- Used **React-Toastify** to replace all alerts with stylish toast notifications.
+- **State**: Data managed _within_ a component (can change over time).
+- **Props**: Data _passed_ from a parent component to a child (read-only).
 
-### 📝 Task Completion Logic
+### **3. What is the useState hook, and how does it work?**
 
-Clicking **Complete Button**:
+`useState` is a React Hook that allows you to create and manage **state** in a functional component.
+It returns an array with two values:
 
-1. It is **removed from Task Status**.
-2. It is added to the **Resolved List**.
-3. The **In Progress count decreases**.
-4. The **Resolved count increases**.
-5. It is removed from the **Customer Tickets list**.
+```js
+const [count, setCount] = useState(0);
+```
 
----
+- `count` → current state value
+- `setCount` → function to update the state
+
+### **4. How can you share state between components in React?**
+
+You can share state by:
+
+1. **Lifting state up** → Move the shared state to the nearest common parent and pass it down as props.
+2. **Using Context API** → For deeply nested components.
+3. **Using state management libraries** (like Redux, Zustand, or Recoil).
+
+### **5. How is event handling done in React?**
+
+Event handling in React uses **camelCase syntax** and passes a function reference:
+
+```jsx
+<button onClick={handleClick}>Click Me</button>
+```
+
+Example handler:
+
+```js
+function handleClick() {
+  console.log("Button clicked!");
+}
+```
+
+React events are **synthetic events**, ensuring consistent behavior across browsers.

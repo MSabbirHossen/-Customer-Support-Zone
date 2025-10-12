@@ -11,9 +11,9 @@ const ResolvedTasks = ({ tickets }) => {
           .map((ticket) => (
             <p
               key={ticket.id}
-              className="p-2 mb-2 bg-white rounded-lg text-md text-center font-semibold"
+              className="p-3 m-3 bg-[#e0e7ff] rounded-lg text-lg font-semibold"
             >
-              {ticket.title} is resolved.
+              {ticket.title}.
             </p>
           ))
       ) : (

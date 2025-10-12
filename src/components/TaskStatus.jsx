@@ -1,3 +1,4 @@
+import React from "react";
 import Status from "./Status";
 
 const TaskStatus = ({ tickets, ticketStatus, setTicketStatus }) => {
@@ -19,7 +20,7 @@ const TaskStatus = ({ tickets, ticketStatus, setTicketStatus }) => {
           ))
       ) : (
         <p className="text-gray-500 italic">
-          Select a ticket to add to Task Status
+          Select a ticket to add to Task Status.
         </p>
       )}
     </div>
