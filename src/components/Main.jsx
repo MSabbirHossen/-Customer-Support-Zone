@@ -20,7 +20,7 @@ const Main = ({ tickets, ticketStatus, setTicketStatus }) => {
           ticketStatus={ticketStatus}
           setTicketStatus={setTicketStatus}
         ></TaskStatus>
-        <ResolvedTasks></ResolvedTasks>
+        <ResolvedTasks tickets={tickets}></ResolvedTasks>
       </div>
     </div>
   );

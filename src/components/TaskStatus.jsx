@@ -1,12 +1,8 @@
 import Status from "./Status";
-import { toast } from "react-toastify";
 
 const TaskStatus = ({ tickets, ticketStatus, setTicketStatus }) => {
-  // const updatedTaskStatus = [...ticketStatus, ticket];
-  const handleCompleteBtn = (title) => {
-    //  Complete Button - alert
-    toast(`${title} resolved.`);
-  };
+  console.log(ticketStatus);
+
   return (
     <div>
       <h1 className="py-1.5 text-xl md:text-2xl font-bold">Task Status</h1>
@@ -19,7 +15,6 @@ const TaskStatus = ({ tickets, ticketStatus, setTicketStatus }) => {
               ticket={ticket}
               ticketStatus={ticketStatus}
               setTicketStatus={setTicketStatus}
-              handleCompleteBtn={handleCompleteBtn}
             ></Status>
           ))
       ) : (

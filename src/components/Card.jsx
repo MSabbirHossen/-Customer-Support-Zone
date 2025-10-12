@@ -27,19 +27,19 @@ const Card = ({ ticket, ticketStatus, setTicketStatus }) => {
         <div
           className={`rounded-3xl px-3 py-1 flex items-center gap-1 ${
             status == "Open"
-              ? "bg-red-400 "
+              ? "bg-green-400 "
               : status == "In-Progress"
               ? " bg-yellow-300"
-              : " bg-green-300 "
+              : " bg-red-300 "
           }`}
         >
           <div
             className={`p-2 rounded-full font-semibold shadow mr-2 ${
               status == "Open"
-                ? "bg-red-700 "
+                ? "bg-green-700 "
                 : status == "In-Progress"
-                ? " bg-yellow-700"
-                : " bg-green-700 "
+                ? " bg-yellow-600"
+                : " bg-red-700 "
             }`}
           ></div>
           {status}
